@@ -1,14 +1,14 @@
 <!-- Datos sincronizados con el portafolio (Drubico/drubico.github.io: assets/lang-es.json, data.json y cv-es.json). Las imágenes se sirven desde diego-rubi.is-a.dev. -->
 
 <p align="center">
-  <img src="https://diego-rubi.is-a.dev/assets/images/my-avatar.png" alt="Diego Rubí - Android Engineer & Full Stack Developer" width="160" />
+  <img src="https://diego-rubi.is-a.dev/assets/images/my-avatar.png" alt="Diego Rubí - Full Stack Developer" width="160" />
 </p>
 
 <h1 align="center">¡Hola! Soy Diego Rubí <img src="https://em-content.zobj.net/source/microsoft-teams/337/waving-hand_1f44b.png" width="32" alt="Saludo"/></h1>
 
 <p align="center">
   <a href="https://diego-rubi.is-a.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=3DDC84&center=true&vCenter=true&width=600&lines=Ingeniero+Inform%C3%A1tico+%7C+Android+%26+Full+Stack;Android+Engineer+%26+Full+Stack+Developer;Kotlin+%26+Jetpack+Compose+%7C+React+%7C+Node.js+%7C+Spring+Boot;Clean+Architecture+%26+APIs+escalables" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=3DDC84&center=true&vCenter=true&width=600&lines=Ingeniero+Inform%C3%A1tico+%7C+Full+Stack+Developer;Full+Stack+Developer+%7C+Web+%26+Android;React+%7C+Angular+%7C+Node.js+%7C+Spring+Boot+%7C+Kotlin;Clean+Architecture+%26+APIs+REST" alt="Typing SVG" />
   </a>
 </p>
 
@@ -38,7 +38,7 @@
 ### Sobre mí
 
 <p align="justify">
-<b>Ingeniero Informático</b> y <b>Desarrollador de Software</b> especializado en aplicaciones móviles nativas <b>Android (Kotlin, Jetpack Compose)</b> y desarrollo <b>Full Stack (React, Node.js, Spring Boot)</b>. Experiencia implementando <b>Clean Architecture</b>, APIs escalables y metodologías ágiles en entornos gubernamentales y corporativos.
+<b>Ingeniero Informático</b> y <b>Desarrollador Full Stack</b>. Construyo aplicaciones web con <b>React, Angular, Node.js y Spring Boot</b>, y apps Android nativas con <b>Kotlin y Jetpack Compose</b>. Experiencia aplicando <b>Clean Architecture</b>, diseñando APIs REST y trabajando con metodologías ágiles en proyectos de gobierno y de empresas privadas.
 </p>
 
 | Android Nativo | En Producción | Arquitectura Sólida | Backend & Cloud |
