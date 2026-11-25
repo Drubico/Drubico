@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-11-25T16:52:01.743Z",
+  "host": {
+    "uptimeSecs": 408155,
+    "ramGb": 23,
+    "load": 1.53,
+    "containers": 44
+  },
+  "kuma": {
+    "total": 17,
+    "green": 17,
+    "uptime24": 99.96,
+    "infra": {
+      "tunnel": "up",
+      "monitoring": "up"
+    }
+  },
+  "apps": [
+    {
+      "label": "portafolio",
+      "url": "https://diego-rubi.is-a.dev",
+      "status": "up"
+    },
+    {
+      "label": "curriculum",
+      "url": "https://curriculum.drubico.com",
+      "status": "up"
+    },
+    {
+      "label": "salariosv",
+      "url": "https://salariosv.drubico.com",
+      "status": "up"
+    },
+    {
+      "label": "drubi-ocr",
+      "url": "https://texto.drubico.com",
+      "status": "up"
+    },
+    {
+      "label": "img-converter",
+      "url": "https://imagen.drubico.com",
+      "status": "up"
+    }
+  ]
+}
