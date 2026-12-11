@@ -58,7 +58,7 @@ Hola, soy **Diego Rubí**. Construyo aplicaciones web con **React, Angular, Node
 </picture>
 
 <p align="center">
-  <sub>Utilidades públicas self-hosted: <a href="https://curriculum.drubico.com/" target="_blank">curriculum.drubico.com</a> · <a href="https://texto.drubico.com/" target="_blank">texto.drubico.com</a> (OCR) · <a href="https://imagen.drubico.com/" target="_blank">imagen.drubico.com</a> (conversor)</sub>
+  <sub>Servicio público self-hosted: <a href="https://curriculum.drubico.com/" target="_blank">curriculum.drubico.com</a> (generador de CV)</sub>
 </p>
 
 ---
