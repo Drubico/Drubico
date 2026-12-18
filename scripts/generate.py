@@ -30,8 +30,6 @@ PUBLIC_APPS: list[dict[str, str]] = [
     {"label": "portafolio", "url": "https://diego-rubi.is-a.dev", "host": "diego-rubi.is-a.dev"},
     {"label": "curriculum", "url": "https://curriculum.drubico.com", "host": "curriculum.drubico.com"},
     {"label": "salariosv", "url": "https://salariosv.drubico.com", "host": "salariosv.drubico.com"},
-    {"label": "drubi-ocr", "url": "https://texto.drubico.com", "host": "texto.drubico.com"},
-    {"label": "img-converter", "url": "https://imagen.drubico.com", "host": "imagen.drubico.com"},
 ]
 
 INTER = "'P Inter',Inter,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
