@@ -23,21 +23,30 @@ Hola, soy **Diego Rubí**. Construyo aplicaciones web con **React, Angular, Node
       <p>Calculadora laboral y fiscal para El Salvador con ISSS, AFP y los 4 tramos de ISR de Hacienda, calculadora inversa, comparador de ofertas y gráficas en tiempo real.<br><sub><code>React 19</code> · <code>TypeScript</code> · <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Koin</code></sub></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://manejosv.drubico.com/" target="_blank">
+        <img src="assets/manejo-sv-web1.webp" alt="Manejo SV Web y Android" width="100%" />
+      </a>
+      <h4><a href="https://manejosv.drubico.com/" target="_blank">Manejo SV</a> — Web &amp; <a href="https://play.google.com/store/apps/details?id=com.drubico.manejosv" target="_blank">Android (Google Play)</a></h4>
+      <p>Práctica para el examen teórico de manejo de El Salvador: 511 preguntas con su fundamento legal, simulacro de 30 preguntas en 30 minutos y repaso de errores, todo sin conexión.<br><sub><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Koin</code> · <code>Astro</code> · <code>TypeScript</code></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://curriculum.drubico.com/" target="_blank">
         <img src="assets/curriculum-service-1.webp" alt="Curriculum Service" width="100%" />
       </a>
       <h4><a href="https://curriculum.drubico.com/" target="_blank">Curriculum Service</a> — Microservicio PDF ATS</h4>
       <p>Servicio en producción que sincroniza los datos del portafolio con caché por TTL y snapshots locales para renderizar vista web y PDFs vectoriales ATS-friendly en español e inglés.<br><sub><code>Python</code> · <code>FastAPI</code> · <code>Jinja2</code> · <code>WeasyPrint</code> · <code>Docker</code></sub></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="assets/finflex_1.webp" alt="Finflex" width="100%" />
       <h4>Finflex — Finanzas personales automatizadas</h4>
       <p>App Android nativa conectada a un pipeline en Python que extrae alertas bancarias y mensajes de Telegram hacia Cloud Firestore para controlar tarjetas, fechas de corte, cuotas y gastos.<br><sub><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Hilt</code> · <code>Python</code> · <code>Firestore</code></sub></p>
     </td>
-    <td width="50%" valign="top">
-      <img src="assets/combo-vip-web.webp" alt="Combo VIP" width="100%" />
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="assets/combo-vip-web.webp" alt="Combo VIP" width="49%" align="left" hspace="12" />
       <h4>Combo VIP — Encuestas corporativas</h4>
       <p>Plataforma empresarial para recolectar y analizar satisfacción de clientes VIP con formularios dinámicos, dashboard de KPIs en vivo y reportes ejecutivos PDF automatizados.<br><sub><code>C#</code> · <code>Blazor</code> · <code>Tailwind CSS</code> · <code>PDFSharp</code></sub></p>
     </td>
