@@ -44,3 +44,9 @@ No hay pruebas ni dependencias: solo la biblioteca estándar. Si no tocaste nada
 
 - 2026-11-25 · Gráficos propios en vez de tarjetas de servicios externos, que no se adaptaban al tema claro u oscuro.
 - 2026-12-22 · Las capturas son copias guardadas en `assets/`. Se enlazaban desde el portafolio y dejaron de verse cuando cambió de estructura. Si allí se renuevan, hay que copiarlas aquí.
+
+## Temas
+
+| Si vas a tocar… | Lee antes |
+|---|---|
+| Las piezas, o no conoces el proyecto | `docs/clean-guide/arquitectura.md` |
