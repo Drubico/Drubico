@@ -17,9 +17,9 @@ Hola, soy **Diego Rubí**. Construyo aplicaciones web con **React, Angular, Node
   <tr>
     <td width="50%" valign="top">
       <a href="https://salariosv.drubico.com/" target="_blank">
-        <img src="assets/salario-sv-web1.webp" alt="SalarioSV Web y Android" width="100%" />
+        <img src="assets/salario-sv-web1.webp" alt="Salario SV Web y Android" width="100%" />
       </a>
-      <h4><a href="https://salariosv.drubico.com/" target="_blank">SalarioSV</a> — Web &amp; <a href="https://play.google.com/store/apps/details?id=com.drubico.salariosv" target="_blank">Android (+100 descargas)</a></h4>
+      <h4><a href="https://salariosv.drubico.com/" target="_blank">Salario SV</a> — Web &amp; <a href="https://play.google.com/store/apps/details?id=com.drubico.salariosv" target="_blank">Android (+100 descargas)</a></h4>
       <p>Calculadora laboral y fiscal para El Salvador con ISSS, AFP y los 4 tramos de ISR de Hacienda, calculadora inversa, comparador de ofertas y gráficas en tiempo real.<br><sub><code>React 19</code> · <code>TypeScript</code> · <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Koin</code></sub></p>
     </td>
     <td width="50%" valign="top">

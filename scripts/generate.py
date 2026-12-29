@@ -411,7 +411,7 @@ def render_terminal(data: dict[str, Any], th: dict[str, str]) -> str:
             "cmd": "ls projects/",
             "out": [
                 [
-                    ("SalarioSV/", th["accentText"], 700),
+                    ("Salario-SV/", th["accentText"], 700),
                     ("   Manejo-SV/", th["accentText"], 700),
                     ("   Curriculum-Service/", th["blue"], 700),
                     ("   Finflex/", th["blue"], 700),
