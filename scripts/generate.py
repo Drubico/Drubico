@@ -27,7 +27,7 @@ DATA_FILE = ASSETS / "data.json"
 
 # Únicos servicios públicos visibles en el rack; todo lo interno queda fuera.
 PUBLIC_APPS: list[dict[str, str]] = [
-    {"label": "portafolio", "url": "https://diego-rubi.is-a.dev", "host": "diego-rubi.is-a.dev"},
+    {"label": "portafolio", "url": "https://drubico.com", "host": "drubico.com"},
     {"label": "curriculum", "url": "https://curriculum.drubico.com", "host": "curriculum.drubico.com"},
     {"label": "salariosv", "url": "https://salariosv.drubico.com", "host": "salariosv.drubico.com"},
 ]

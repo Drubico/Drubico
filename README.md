@@ -7,7 +7,7 @@
 
 Hola, soy **Diego Rubí**. Construyo aplicaciones web con **React, Angular, Node.js y Spring Boot**, y apps Android nativas con **Kotlin y Jetpack Compose** aplicando **Clean Architecture**. Me gusta llevar productos de principio a fin y operar mi propio servidor doméstico en **Ubuntu Server + Docker + Cloudflare Tunnel**.
 
-**[diego-rubi.is-a.dev](https://diego-rubi.is-a.dev)** · **[CV en vivo (PDF)](https://curriculum.drubico.com/)** · **[LinkedIn](https://www.linkedin.com/in/drubico/)** · **[Google Play](https://play.google.com/store/apps/dev?id=5906834204268116327)** · **[drubico@gmail.com](mailto:drubico@gmail.com)**
+**[drubico.com](https://drubico.com)** · **[CV en vivo (PDF)](https://curriculum.drubico.com/)** · **[LinkedIn](https://www.linkedin.com/in/drubico/)** · **[Google Play](https://play.google.com/store/apps/dev?id=5906834204268116327)** · **[drubico@gmail.com](mailto:drubico@gmail.com)**
 
 ---
 
@@ -54,7 +54,7 @@ Hola, soy **Diego Rubí**. Construyo aplicaciones web con **React, Angular, Node
 </table>
 
 <p align="center">
-  <sub>Más proyectos en <a href="https://diego-rubi.is-a.dev/#portfolio" target="_blank">diego-rubi.is-a.dev/#portfolio</a> · Apps publicadas en <a href="https://play.google.com/store/apps/dev?id=5906834204268116327" target="_blank">Google Play</a></sub>
+  <sub>Más proyectos en <a href="https://drubico.com/#proyectos" target="_blank">drubico.com/#proyectos</a> · Apps publicadas en <a href="https://play.google.com/store/apps/dev?id=5906834204268116327" target="_blank">Google Play</a></sub>
 </p>
 
 ---
@@ -91,7 +91,7 @@ Hola, soy **Diego Rubí**. Construyo aplicaciones web con **React, Angular, Node
 | **Oct 2022 — Feb 2024** | Mobile Developer | **Secretaría de Innovación de la Presidencia** | Apps de alta concurrencia en Kotlin, Flutter y APIs con Node.js |
 | **Feb 2022 — Oct 2022** | Mobile Developer | **Ministerio de Salud** | Migración de Java a Kotlin, Dagger Hilt y mejora de latencia (-40%) |
 
-> **Formación:** Ingeniero Informático — *Universidad Centroamericana José Simeón Cañas (UCA)* (2017–2025) · **Idiomas:** Español (nativo) · Inglés (B1) · **Detalle completo y certificaciones:** [curriculum.drubico.com](https://curriculum.drubico.com/) ([PDF directo](https://diego-rubi.is-a.dev/assets/cv_es.pdf)).
+> **Formación:** Ingeniero Informático — *Universidad Centroamericana José Simeón Cañas (UCA)* (2017–2025) · **Idiomas:** Español (nativo) · Inglés (B1) · **Detalle completo y certificaciones:** [curriculum.drubico.com](https://curriculum.drubico.com/) ([PDF directo](https://drubico.com/assets/cv_es.pdf)).
 
 ---
 
