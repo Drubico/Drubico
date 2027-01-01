@@ -413,6 +413,7 @@ def render_terminal(data: dict[str, Any], th: dict[str, str]) -> str:
                 [
                     ("Salario-SV/", th["accentText"], 700),
                     ("   Manejo-SV/", th["accentText"], 700),
+                    ("   @lessa/", th["accentText"], 700),
                     ("   Curriculum-Service/", th["blue"], 700),
                     ("   Finflex/", th["blue"], 700),
                     ("   drubicorp/", th["blue"], 700),

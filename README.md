@@ -32,21 +32,28 @@ Hola, soy **Diego Rubí**. Construyo aplicaciones web con **React, Angular, Node
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://lessa.drubico.com/" target="_blank">
+        <img src="assets/lessa-web1.webp" alt="@lessa Web y Android" width="100%" />
+      </a>
+      <h4><a href="https://lessa.drubico.com/" target="_blank">@lessa</a> — Web &amp; <a href="https://play.google.com/store/apps/details?id=com.drubico.lessa" target="_blank">Android (Google Play)</a></h4>
+      <p>Diccionario gratuito de Lengua de Señas Salvadoreña (LESSA): 103 señas animadas en 10 categorías, buscador que perdona tildes y app Android sin conexión ni anuncios.<br><sub><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Koin</code> · <code>Astro</code> · <code>TypeScript</code></sub></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://curriculum.drubico.com/" target="_blank">
         <img src="assets/curriculum-service-1.webp" alt="Curriculum Service" width="100%" />
       </a>
       <h4><a href="https://curriculum.drubico.com/" target="_blank">Curriculum Service</a> — Microservicio PDF ATS</h4>
       <p>Servicio en producción que sincroniza los datos del portafolio con caché por TTL y snapshots locales para renderizar vista web y PDFs vectoriales ATS-friendly en español e inglés.<br><sub><code>Python</code> · <code>FastAPI</code> · <code>Jinja2</code> · <code>WeasyPrint</code> · <code>Docker</code></sub></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="assets/finflex_1.webp" alt="Finflex" width="100%" />
       <h4>Finflex — Finanzas personales automatizadas</h4>
       <p>App Android nativa conectada a un pipeline en Python que extrae alertas bancarias y mensajes de Telegram hacia Cloud Firestore para controlar tarjetas, fechas de corte, cuotas y gastos.<br><sub><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Hilt</code> · <code>Python</code> · <code>Firestore</code></sub></p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <img src="assets/combo-vip-web.webp" alt="Combo VIP" width="49%" align="left" hspace="12" />
+    <td width="50%" valign="top">
+      <img src="assets/combo-vip-web.webp" alt="Combo VIP" width="100%" />
       <h4>Combo VIP — Encuestas corporativas</h4>
       <p>Plataforma empresarial para recolectar y analizar satisfacción de clientes VIP con formularios dinámicos, dashboard de KPIs en vivo y reportes ejecutivos PDF automatizados.<br><sub><code>C#</code> · <code>Blazor</code> · <code>Tailwind CSS</code> · <code>PDFSharp</code></sub></p>
     </td>
